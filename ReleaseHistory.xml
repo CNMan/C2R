@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<ReleaseHistory PublishedDate="12/06/2026 16:11">
+<ReleaseHistory PublishedDate="12/08/2026 03:09">
   <UpdateChannel Name="InsiderSlow" ID="CurrentPreview" DisplayName="Current Channel (Preview)">
-    <Update Latest="True" Version="2612" LegacyVersion="16.0.20729.20014" Build="20729.20014" PubTime="2026-12-03T20:29:18.97Z" />
-    <Update Latest="False" Version="2611" LegacyVersion="16.0.20625.20102" Build="20625.20102" PubTime="2026-11-16T20:27:43.927Z" />
+    <Update Latest="True" Version="2612" LegacyVersion="16.0.20729.20032" Build="20729.20032" PubTime="2026-12-08T02:50:56.607Z" />
+    <Update Latest="False" Version="2612" LegacyVersion="16.0.20729.20014" Build="20729.20014" PubTime="2026-12-03T20:29:18.97Z" />
   </UpdateChannel>
   <UpdateChannel Name="Current" ID="Current" DisplayName="Current Channel">
     <Update Latest="True" Version="2611" LegacyVersion="16.0.20625.20174" Build="20625.20174" PubTime="2026-12-01T21:50:41.01Z" />
