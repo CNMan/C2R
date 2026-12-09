@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Version>
-  <Available Build="16.0.17932.21140" I320Hash="2BCE96ED5C51BFA63FE6E1406EE22E87" I640Hash="CAC53B7F18041D7D84D29F5D2DCF0650" I320Version="16.0.17932.21140" I640Version="16.0.17932.21140" />
+  <Available Build="16.0.17932.21216" I320Hash="E070CDD07DF439AA3E41E756E033C780" I640Hash="B5049EE93E06D130B39CBEC3B4AA5628" I320Version="16.0.17932.21216" I640Version="16.0.17932.21216" />
   <SecurityFixes LastBuild="" />
   <RequiredClientVersion Build="15.0.4446.1000" />
   <MinUpgradeBuild Build="16.0.0.0" />
@@ -750,10 +750,10 @@
   </ProductReleaseIds>
   <DeliveryMechanism FFNRoot="C02D8FE6-5242-4DA8-972F-82EE55E00671" />
   <AvailableBuilds>
-    <AvailableBuild RestrictionType="Default" Version="16.0.17932.21140" />
+    <AvailableBuild RestrictionType="Default" Version="16.0.17932.21216" />
   </AvailableBuilds>
   <Throttle Value="1000" />
-  <LKG Value="16.0.17932.21140" />
-  <CreatedTimeUtc Value="11/09/2026 01:22" />
+  <LKG Value="16.0.17932.21216" />
+  <CreatedTimeUtc Value="12/08/2026 08:36" />
   <ExpiredBuilds />
 </Version>
