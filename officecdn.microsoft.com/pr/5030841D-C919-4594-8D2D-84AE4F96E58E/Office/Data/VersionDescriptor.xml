@@ -347,8 +347,8 @@
   <AvailableBuilds>
     <AvailableBuild RestrictionType="Default" Version="16.0.14334.21116" />
   </AvailableBuilds>
-  <Throttle Value="1" />
+  <Throttle Value="10" />
   <LKG Value="16.0.14334.21048" />
-  <CreatedTimeUtc Value="12/08/2026 17:08" />
+  <CreatedTimeUtc Value="12/10/2026 22:46" />
   <ExpiredBuilds />
 </Version>
