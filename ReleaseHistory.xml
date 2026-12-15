@@ -1,19 +1,19 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<ReleaseHistory PublishedDate="12/13/2026 17:29">
+<ReleaseHistory PublishedDate="12/15/2026 04:27">
   <UpdateChannel Name="InsiderSlow" ID="CurrentPreview" DisplayName="Current Channel (Preview)">
-    <Update Latest="True" Version="2612" LegacyVersion="16.0.20729.20052" Build="20729.20052" PubTime="2026-12-10T20:26:38.227Z" />
-    <Update Latest="False" Version="2612" LegacyVersion="16.0.20729.20032" Build="20729.20032" PubTime="2026-12-08T02:50:56.607Z" />
+    <Update Latest="True" Version="2612" LegacyVersion="16.0.20729.20060" Build="20729.20060" PubTime="2026-12-14T21:46:22.173Z" />
+    <Update Latest="False" Version="2612" LegacyVersion="16.0.20729.20052" Build="20729.20052" PubTime="2026-12-10T20:26:38.227Z" />
   </UpdateChannel>
   <UpdateChannel Name="Current" ID="Current" DisplayName="Current Channel">
-    <Update Latest="True" Version="2611" LegacyVersion="16.0.20625.20206" Build="20625.20206" PubTime="2026-12-08T13:34:19.93Z" />
-    <Update Latest="False" Version="2611" LegacyVersion="16.0.20625.20174" Build="20625.20174" PubTime="2026-12-01T21:50:41.01Z" />
+    <Update Latest="True" Version="2611" LegacyVersion="16.0.20625.20232" Build="20625.20232" PubTime="2026-12-14T21:53:37.317Z" />
+    <Update Latest="False" Version="2611" LegacyVersion="16.0.20625.20206" Build="20625.20206" PubTime="2026-12-08T13:34:19.93Z" />
   </UpdateChannel>
   <UpdateChannel Name="FirstReleaseDeferred" ID="SemiAnnualPreview" DisplayName="Semi-Annual Enterprise Channel (Preview)">
     <Update Latest="True" Version="2602" LegacyVersion="16.0.19725.20796" Build="19725.20796" PubTime="2026-12-08T16:57:17.45Z" />
     <Update Latest="False" Version="2602" LegacyVersion="16.0.19725.20730" Build="19725.20730" PubTime="2026-11-10T13:19:33.897Z" />
   </UpdateChannel>
   <UpdateChannel Name="Deferred" ID="SemiAnnual" DisplayName="Semi-Annual Enterprise Channel">
-    <Update Latest="True" Version="2611" LegacyVersion="16.0.20625.20202" Build="20625.20202" PubTime="2026-12-08T13:23:27.95Z" />
+    <Update Latest="True" Version="2611" LegacyVersion="16.0.20625.20232" Build="20625.20232" PubTime="2026-12-15T00:06:27.887Z" />
     <Update Latest="False" Version="2610" LegacyVersion="16.0.20527.20276" Build="20527.20276" PubTime="2026-12-08T17:13:07.423Z" />
     <Update Latest="False" Version="2610" LegacyVersion="16.0.20527.20192" Build="20527.20192" PubTime="2026-11-10T19:11:59.96Z" />
   </UpdateChannel>
@@ -71,7 +71,8 @@
     <Update Latest="False" Version="LTSB2021" LegacyVersion="16.0.14332.20839" Build="14332.20839" PubTime="2025-01-14T16:27:40.953Z" />
   </UpdateChannel>
   <UpdateChannel Name="Perpetual2024" ID="PerpetualVL2024" DisplayName="Office 2024 Perpetual Enterprise">
-    <Update Latest="True" Version="LTSB2024" LegacyVersion="16.0.17932.21216" Build="17932.21216" PubTime="2026-12-08T16:55:49.81Z" />
+    <Update Latest="True" Version="LTSB2024" LegacyVersion="16.0.17932.21222" Build="17932.21222" PubTime="2026-12-14T21:46:59.683Z" />
+    <Update Latest="False" Version="LTSB2024" LegacyVersion="16.0.17932.21216" Build="17932.21216" PubTime="2026-12-08T16:55:49.81Z" />
     <Update Latest="False" Version="LTSB2024" LegacyVersion="16.0.17932.21140" Build="17932.21140" PubTime="2026-11-10T14:27:48.257Z" />
     <Update Latest="False" Version="LTSB2024" LegacyVersion="16.0.17932.21056" Build="17932.21056" PubTime="2026-10-13T13:19:01.993Z" />
     <Update Latest="False" Version="LTSB2024" LegacyVersion="16.0.17932.21000" Build="17932.21000" PubTime="2026-09-17T02:11:44.617Z" />
@@ -97,7 +98,7 @@
     <Update Latest="False" Version="LTSB2024" LegacyVersion="16.0.17932.20222" Build="17932.20222" PubTime="2025-01-14T14:38:24.12Z" />
   </UpdateChannel>
   <UpdateChannel Name="MonthlyEnterprise" ID="MonthlyEnterprise" DisplayName="Monthly Enterprise Channel">
-    <Update Latest="True" Version="2611" LegacyVersion="16.0.20625.20204" Build="20625.20204" PubTime="2026-12-08T13:20:07.307Z" />
-    <Update Latest="False" Version="2610" LegacyVersion="16.0.20527.20278" Build="20527.20278" PubTime="2026-12-08T18:50:51.64Z" />
+    <Update Latest="True" Version="2611" LegacyVersion="16.0.20625.20232" Build="20625.20232" PubTime="2026-12-14T22:02:57.723Z" />
+    <Update Latest="False" Version="2611" LegacyVersion="16.0.20625.20204" Build="20625.20204" PubTime="2026-12-08T13:20:07.307Z" />
   </UpdateChannel>
 </ReleaseHistory>
