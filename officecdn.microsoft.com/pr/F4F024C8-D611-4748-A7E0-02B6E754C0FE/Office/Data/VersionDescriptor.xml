@@ -758,8 +758,8 @@
     <AvailableBuild RestrictionType="Default" Version="16.0.20625.20232" />
     <AvailableBuild RestrictionType="OS" Value="7" Version="16.0.12527.21416" />
   </AvailableBuilds>
-  <Throttle Value="400" />
+  <Throttle Value="1000" />
   <LKG Value="16.0.12527.21416" />
-  <CreatedTimeUtc Value="12/15/2026 00:18" />
+  <CreatedTimeUtc Value="12/15/2026 15:36" />
   <ExpiredBuilds />
 </Version>

@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<ReleaseHistory PublishedDate="12/15/2026 04:27">
+<ReleaseHistory PublishedDate="12/16/2026 02:43">
   <UpdateChannel Name="InsiderSlow" ID="CurrentPreview" DisplayName="Current Channel (Preview)">
     <Update Latest="True" Version="2612" LegacyVersion="16.0.20729.20060" Build="20729.20060" PubTime="2026-12-14T21:46:22.173Z" />
     <Update Latest="False" Version="2612" LegacyVersion="16.0.20729.20052" Build="20729.20052" PubTime="2026-12-10T20:26:38.227Z" />
@@ -9,11 +9,12 @@
     <Update Latest="False" Version="2611" LegacyVersion="16.0.20625.20206" Build="20625.20206" PubTime="2026-12-08T13:34:19.93Z" />
   </UpdateChannel>
   <UpdateChannel Name="FirstReleaseDeferred" ID="SemiAnnualPreview" DisplayName="Semi-Annual Enterprise Channel (Preview)">
-    <Update Latest="True" Version="2602" LegacyVersion="16.0.19725.20796" Build="19725.20796" PubTime="2026-12-08T16:57:17.45Z" />
-    <Update Latest="False" Version="2602" LegacyVersion="16.0.19725.20730" Build="19725.20730" PubTime="2026-11-10T13:19:33.897Z" />
+    <Update Latest="True" Version="2602" LegacyVersion="16.0.19725.20806" Build="19725.20806" PubTime="2026-12-16T02:16:48.53Z" />
+    <Update Latest="False" Version="2602" LegacyVersion="16.0.19725.20796" Build="19725.20796" PubTime="2026-12-08T16:57:17.45Z" />
   </UpdateChannel>
   <UpdateChannel Name="Deferred" ID="SemiAnnual" DisplayName="Semi-Annual Enterprise Channel">
     <Update Latest="True" Version="2611" LegacyVersion="16.0.20625.20232" Build="20625.20232" PubTime="2026-12-15T00:06:27.887Z" />
+    <Update Latest="False" Version="2610" LegacyVersion="16.0.20527.20288" Build="20527.20288" PubTime="2026-12-15T18:53:27.617Z" />
     <Update Latest="False" Version="2610" LegacyVersion="16.0.20527.20276" Build="20527.20276" PubTime="2026-12-08T17:13:07.423Z" />
     <Update Latest="False" Version="2610" LegacyVersion="16.0.20527.20192" Build="20527.20192" PubTime="2026-11-10T19:11:59.96Z" />
   </UpdateChannel>
@@ -99,6 +100,6 @@
   </UpdateChannel>
   <UpdateChannel Name="MonthlyEnterprise" ID="MonthlyEnterprise" DisplayName="Monthly Enterprise Channel">
     <Update Latest="True" Version="2611" LegacyVersion="16.0.20625.20232" Build="20625.20232" PubTime="2026-12-14T22:02:57.723Z" />
-    <Update Latest="False" Version="2611" LegacyVersion="16.0.20625.20204" Build="20625.20204" PubTime="2026-12-08T13:20:07.307Z" />
+    <Update Latest="False" Version="2610" LegacyVersion="16.0.20527.20288" Build="20527.20288" PubTime="2026-12-15T03:12:43.417Z" />
   </UpdateChannel>
 </ReleaseHistory>
