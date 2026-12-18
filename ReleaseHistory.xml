@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<ReleaseHistory PublishedDate="12/16/2026 23:26">
+<ReleaseHistory PublishedDate="12/17/2026 21:24">
   <UpdateChannel Name="InsiderSlow" ID="CurrentPreview" DisplayName="Current Channel (Preview)">
     <Update Latest="True" Version="2612" LegacyVersion="16.0.20729.20060" Build="20729.20060" PubTime="2026-12-14T21:46:22.173Z" />
     <Update Latest="False" Version="2612" LegacyVersion="16.0.20729.20052" Build="20729.20052" PubTime="2026-12-10T20:26:38.227Z" />
