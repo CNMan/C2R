@@ -1278,7 +1278,7 @@
     "IsDefault": true
   },
   {
-    "Id": 1976202,
+    "Id": 1978218,
     "Name": "Default",
     "Order": 110,
     "FFN": "55336b82-a18d-4dd6-b5f6-9e5095c314a6",
@@ -1314,7 +1314,7 @@
     "IsDefault": true
   },
   {
-    "Id": 1976203,
+    "Id": 1978219,
     "Name": "Default",
     "Order": 111,
     "FFN": "55336b82-a18d-4dd6-b5f6-9e5095c314a6",
@@ -1350,7 +1350,7 @@
     "IsDefault": true
   },
   {
-    "Id": 1976204,
+    "Id": 1978220,
     "Name": "Default",
     "Order": 112,
     "FFN": "55336b82-a18d-4dd6-b5f6-9e5095c314a6",
@@ -1422,7 +1422,7 @@
     "IsDefault": true
   },
   {
-    "Id": 1976205,
+    "Id": 1978221,
     "Name": "Default",
     "Order": 120,
     "FFN": "55336b82-a18d-4dd6-b5f6-9e5095c314a6",
@@ -1458,7 +1458,7 @@
     "IsDefault": true
   },
   {
-    "Id": 1976206,
+    "Id": 1978222,
     "Name": "Default",
     "Order": 121,
     "FFN": "55336b82-a18d-4dd6-b5f6-9e5095c314a6",
@@ -1494,7 +1494,7 @@
     "IsDefault": true
   },
   {
-    "Id": 1976207,
+    "Id": 1978223,
     "Name": "Default",
     "Order": 122,
     "FFN": "55336b82-a18d-4dd6-b5f6-9e5095c314a6",
@@ -1530,7 +1530,7 @@
     "IsDefault": true
   },
   {
-    "Id": 1976208,
+    "Id": 1978224,
     "Name": "Default",
     "Order": 123,
     "FFN": "55336b82-a18d-4dd6-b5f6-9e5095c314a6",
@@ -3203,9 +3203,9 @@
     "Name": "Default",
     "Order": 100,
     "FFN": "ea4a4090-de26-49d7-93c1-91bff9e53fc3",
-    "AvailableBuild": "16.0.20821.20004",
+    "AvailableBuild": "16.0.20827.20000",
     "ThrottleLevel": 1000,
-    "LkgBuild": "16.0.20821.20004",
+    "LkgBuild": "16.0.20827.20000",
     "ExpiredBuilds": [
       "16.0.19518.20000",
       "16.0.19707.20000",
@@ -3218,7 +3218,7 @@
     "ForkName": "Main",
     "BuildRank": 1,
     "Type": "Default",
-    "UpdatedTimeUtc": "2026-12-22T23:30:30.963",
+    "UpdatedTimeUtc": "2026-12-28T22:35:19.933",
     "AvailabilityTimestampUtc": null,
     "OfficeTenantIds": [],
     "OfficeProductNames": [],
@@ -3303,14 +3303,14 @@
     "Name": "Default",
     "Order": 100,
     "FFN": "f3260cf1-a92c-4c75-b02e-d64c0a86a968",
-    "AvailableBuild": "16.0.20729.20128",
+    "AvailableBuild": "16.0.20827.20002",
     "ThrottleLevel": 1000,
-    "LkgBuild": "16.0.20729.20128",
+    "LkgBuild": "16.0.20827.20002",
     "ExpiredBuilds": [],
-    "ForkName": "2611-Nov",
+    "ForkName": "2612-Dec",
     "BuildRank": 1,
     "Type": "Default",
-    "UpdatedTimeUtc": "2026-12-26T03:50:17.387",
+    "UpdatedTimeUtc": "2026-12-28T22:55:21.143",
     "AvailabilityTimestampUtc": null,
     "OfficeTenantIds": [],
     "OfficeProductNames": [],
